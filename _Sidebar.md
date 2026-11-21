@@ -4,6 +4,7 @@
 - [Install](Install)
 - [File manager](File-manager)
 - [Parked domains](Parked-domains)
+- [PHP settings](PHP-settings)
 
 **Reference**
 
