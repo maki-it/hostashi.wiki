@@ -6,6 +6,7 @@
 - [Parked domains](Parked-domains)
 - [PHP settings](PHP-settings)
 - [Audit log](Audit-log)
+- [Services and dashboard](Services-and-dashboard)
 
 **Reference**
 
