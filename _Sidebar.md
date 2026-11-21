@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Install](Install)
+- [File manager](File-manager)
 
 **Reference**
 
