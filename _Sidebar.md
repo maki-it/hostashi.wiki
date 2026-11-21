@@ -5,6 +5,7 @@
 - [File manager](File-manager)
 - [Parked domains](Parked-domains)
 - [PHP settings](PHP-settings)
+- [Site logs](Site-logs)
 - [Audit log](Audit-log)
 - [Services and dashboard](Services-and-dashboard)
 
