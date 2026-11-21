@@ -5,6 +5,7 @@
 - [File manager](File-manager)
 - [Parked domains](Parked-domains)
 - [PHP settings](PHP-settings)
+- [Audit log](Audit-log)
 
 **Reference**
 
