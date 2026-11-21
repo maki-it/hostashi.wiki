@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Install](Install)
 - [File manager](File-manager)
+- [Parked domains](Parked-domains)
 
 **Reference**
 
