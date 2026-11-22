@@ -2,9 +2,13 @@
 
 - [Home](Home)
 - [Install](Install)
+- [First steps](First-steps)
 
 **Sites**
 
+- [Sites](Sites)
+- [Domains and HTTPS](Domains-and-HTTPS)
+- [SSH and SFTP](SSH-and-SFTP)
 - [Parked domains](Parked-domains)
 - [PHP settings](PHP-settings)
 - [Object cache](Object-cache)
@@ -19,6 +23,7 @@
 
 **Server**
 
+- [Users and roles](Users-and-roles)
 - [Services and dashboard](Services-and-dashboard)
 - [System settings](System-settings)
 - [Email notifications](Email-notifications)
