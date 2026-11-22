@@ -1,24 +1,33 @@
-**Hostashi**
+**Getting started**
 
 - [Home](Home)
 - [Install](Install)
-- [Database limits](Database-limits)
-- [File manager](File-manager)
+
+**Sites**
+
 - [Parked domains](Parked-domains)
 - [PHP settings](PHP-settings)
+- [Object cache](Object-cache)
 - [Security headers](Security-headers)
 - [Real visitor address](Real-visitor-address)
+- [File manager](File-manager)
 - [Site logs](Site-logs)
-- [Audit log](Audit-log)
+
+**Databases**
+
+- [Database limits](Database-limits)
+
+**Server**
+
 - [Services and dashboard](Services-and-dashboard)
 - [System settings](System-settings)
+- [Email notifications](Email-notifications)
+- [Audit log](Audit-log)
 
 **Reference**
 
 - [Command line](Command-line)
 - [Ports and files](Ports-and-files)
-- [Email notifications](Email-notifications)
-- [Object cache](Object-cache)
 
 **Troubleshooting**
 
