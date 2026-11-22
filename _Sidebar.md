@@ -7,6 +7,7 @@
 - [Parked domains](Parked-domains)
 - [PHP settings](PHP-settings)
 - [Security headers](Security-headers)
+- [Real visitor address](Real-visitor-address)
 - [Site logs](Site-logs)
 - [Audit log](Audit-log)
 - [Services and dashboard](Services-and-dashboard)
