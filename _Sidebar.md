@@ -11,6 +11,7 @@
 - [Site logs](Site-logs)
 - [Audit log](Audit-log)
 - [Services and dashboard](Services-and-dashboard)
+- [System settings](System-settings)
 
 **Reference**
 
