@@ -7,6 +7,7 @@
 **Sites**
 
 - [Sites](Sites)
+- [Site types](Site-types)
 - [Domains and HTTPS](Domains-and-HTTPS)
 - [SSH and SFTP](SSH-and-SFTP)
 - [Cron jobs](Cron-jobs)
