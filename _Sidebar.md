@@ -9,6 +9,8 @@
 - [Sites](Sites)
 - [Domains and HTTPS](Domains-and-HTTPS)
 - [SSH and SFTP](SSH-and-SFTP)
+- [Cron jobs](Cron-jobs)
+- [Limits](Limits)
 - [Parked domains](Parked-domains)
 - [PHP settings](PHP-settings)
 - [Object cache](Object-cache)
@@ -19,11 +21,13 @@
 
 **Databases**
 
+- [Databases](Databases)
 - [Database limits](Database-limits)
 
 **Server**
 
 - [Users and roles](Users-and-roles)
+- [Backups](Backups)
 - [Services and dashboard](Services-and-dashboard)
 - [System settings](System-settings)
 - [Email notifications](Email-notifications)
