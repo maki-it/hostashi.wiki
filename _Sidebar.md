@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Install](Install)
+- [Database limits](Database-limits)
 - [File manager](File-manager)
 - [Parked domains](Parked-domains)
 - [PHP settings](PHP-settings)
