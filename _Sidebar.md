@@ -28,6 +28,8 @@
 
 - [Users and roles](Users-and-roles)
 - [Backups](Backups)
+- [Firewall](Firewall)
+- [Moving from CloudPanel](CloudPanel-import)
 - [Services and dashboard](Services-and-dashboard)
 - [System settings](System-settings)
 - [Email notifications](Email-notifications)
