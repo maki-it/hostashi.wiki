@@ -11,6 +11,7 @@
 - [Domains and HTTPS](Domains-and-HTTPS)
 - [SSH and SFTP](SSH-and-SFTP)
 - [Cron jobs](Cron-jobs)
+- [Git deploy](Git-deploy)
 - [Limits](Limits)
 - [Parked domains](Parked-domains)
 - [PHP settings](PHP-settings)

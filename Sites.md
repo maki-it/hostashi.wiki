@@ -43,6 +43,7 @@ Upload your files with SFTP ([SSH and SFTP](SSH-and-SFTP)) or the [file manager]
 | Domains & HTTPS | domains, certificate, HSTS, [security headers](Security-headers), [real visitor address](Real-visitor-address) |
 | Web | web root folder, single-page app fallback, asset caching; the app, proxy or redirect settings; [changing the type](Site-types#change-the-type) |
 | Files | the [file manager](File-manager) |
+| Git | [deploys from a Git repository](Git-deploy), rollbacks and the webhook |
 | PHP | PHP version and [settings](PHP-settings) |
 | Cron | scheduled jobs |
 | SSH & SFTP | keys for logging in as the site's user |
