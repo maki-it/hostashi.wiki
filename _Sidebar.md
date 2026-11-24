@@ -12,6 +12,7 @@
 - [SSH and SFTP](SSH-and-SFTP)
 - [Cron jobs](Cron-jobs)
 - [Git deploy](Git-deploy)
+- [Virus scan](Virus-scan)
 - [Limits](Limits)
 - [Parked domains](Parked-domains)
 - [PHP settings](PHP-settings)
