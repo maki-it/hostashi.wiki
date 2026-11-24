@@ -18,6 +18,7 @@
 - [Object cache](Object-cache)
 - [Security headers](Security-headers)
 - [Real visitor address](Real-visitor-address)
+- [Access protection](Access-protection)
 - [File manager](File-manager)
 - [Site logs](Site-logs)
 

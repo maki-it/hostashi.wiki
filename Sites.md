@@ -41,6 +41,7 @@ Upload your files with SFTP ([SSH and SFTP](SSH-and-SFTP)) or the [file manager]
 |-----|-------------------|
 | Overview | state, availability (enable, disable), delete |
 | Domains & HTTPS | domains, certificate, HSTS, [security headers](Security-headers), [real visitor address](Real-visitor-address) |
+| Access | [IP rules and password protection](Access-protection) |
 | Web | web root folder, single-page app fallback, asset caching; the app, proxy or redirect settings; [changing the type](Site-types#change-the-type) |
 | Files | the [file manager](File-manager) |
 | Git | [deploys from a Git repository](Git-deploy), rollbacks and the webhook |
