@@ -28,6 +28,7 @@
 **Server**
 
 - [Users and roles](Users-and-roles)
+- [API tokens](API-tokens)
 - [Backups](Backups)
 - [Firewall](Firewall)
 - [Moving from CloudPanel](CloudPanel-import)
