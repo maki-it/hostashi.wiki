@@ -20,6 +20,7 @@
 - [Real visitor address](Real-visitor-address)
 - [Access protection](Access-protection)
 - [File manager](File-manager)
+- [Reset permissions](Reset-permissions)
 - [Site logs](Site-logs)
 
 **Databases**
