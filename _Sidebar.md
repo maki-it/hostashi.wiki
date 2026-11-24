@@ -34,6 +34,7 @@
 - [Firewall](Firewall)
 - [Moving from CloudPanel](CloudPanel-import)
 - [Services and dashboard](Services-and-dashboard)
+- [Site usage](Site-usage)
 - [System settings](System-settings)
 - [Email notifications](Email-notifications)
 - [Audit log](Audit-log)
