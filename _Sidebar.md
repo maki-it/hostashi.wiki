@@ -17,6 +17,7 @@
 - [Parked domains](Parked-domains)
 - [PHP settings](PHP-settings)
 - [Object cache](Object-cache)
+- [Application profiles](Application-profiles)
 - [Security headers](Security-headers)
 - [Real visitor address](Real-visitor-address)
 - [Access protection](Access-protection)
