@@ -23,6 +23,7 @@
 - [Access protection](Access-protection)
 - [File manager](File-manager)
 - [Reset permissions](Reset-permissions)
+- [Staging and copies](Staging-and-copies)
 - [Site logs](Site-logs)
 
 **Databases**
