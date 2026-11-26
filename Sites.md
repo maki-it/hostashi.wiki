@@ -48,6 +48,7 @@ Upload your files with SFTP ([SSH and SFTP](SSH-and-SFTP)) or the [file manager]
 | Files | the [file manager](File-manager) |
 | Git | [deploys from a Git repository](Git-deploy), rollbacks and the webhook |
 | PHP | PHP version and [settings](PHP-settings) |
+| Cache | the page cache and the [object cache](Object-cache) (PHP sites) |
 | Cron | scheduled jobs |
 | SSH & SFTP | keys for logging in as the site's user |
 | Limits | CPU, memory, processes and disk |
