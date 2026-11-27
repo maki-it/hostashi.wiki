@@ -22,7 +22,7 @@
 - [Real visitor address](Real-visitor-address)
 - [Access protection](Access-protection)
 - [File manager](File-manager)
-- [Reset permissions](Reset-permissions)
+- [Reset file permissions](Reset-file-permissions)
 - [Staging and copies](Staging-and-copies)
 - [Site logs](Site-logs)
 
