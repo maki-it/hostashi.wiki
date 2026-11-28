@@ -9,6 +9,7 @@
 - [Sites](Sites)
 - [Site types](Site-types)
 - [Domains and HTTPS](Domains-and-HTTPS)
+- [DNS accounts](DNS-accounts)
 - [SSH and SFTP](SSH-and-SFTP)
 - [Cron jobs](Cron-jobs)
 - [Git deploy](Git-deploy)
